@@ -1,6 +1,12 @@
-# WOW@UTN 2026 — Live Q&A
+# Live Polling & Q&A
 
 A web application for interactive student orientation sessions. It lets a host create questions, share a QR code, manage separate workspaces, collect answers and present results on a shared screen without requiring manual collection.
+
+## Interface
+
+![Participant join view](docs/screenshots/participant-view.png)
+
+*Participant join view — archived interface, cropped for privacy.*
 
 ## How it works
 
