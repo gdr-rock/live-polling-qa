@@ -8,6 +8,18 @@ A web application for interactive student orientation sessions. It lets a host c
 
 *Participant join view — archived interface, cropped for privacy.*
 
+### Host dashboard
+
+![Host dashboard with demo questions and responses](docs/screenshots/host-dashboard.jpg)
+
+*Source-derived private demo with fictional questions and responses.*
+
+### Projector view
+
+![Projector view showing a sample poll and its results](docs/screenshots/projector-view.jpg)
+
+*Sample poll: “Which topic interests you most?” with 20 fictional responses.*
+
 ## How it works
 
 ```mermaid
