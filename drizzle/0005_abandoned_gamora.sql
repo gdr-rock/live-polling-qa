@@ -1,0 +1,1 @@
+ALTER TABLE `rooms` ADD `rating_round` text DEFAULT 'half' NOT NULL;
